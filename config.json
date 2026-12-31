@@ -1,0 +1,17 @@
+{
+  "seed": 42,
+  "dataset_file": "indonesia_bpjs_kesehatan_faskes_pelayanan_enriched_2026.csv",
+  "target_col": "kategori_kualitas_pengalaman_pasien",
+  "drop_cols": [
+    "kunjungan_id",
+    "teks_evaluasi_pasien",
+    "timestamp_pelayanan",
+    "penalaran_klinis_pelayanan_cot"
+  ],
+  "numeric_fix_cols": [
+    "panjang_karakter_evaluasi",
+    "jumlah_kata_evaluasi"
+  ],
+  "test_size": 0.2,
+  "model_output": "model_pipeline_bpjs.joblib"
+}
